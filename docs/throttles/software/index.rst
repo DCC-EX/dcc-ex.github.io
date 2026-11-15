@@ -20,18 +20,20 @@ Android (Phones and Tablets)
 - :doc:`Engine Driver (Android)<engine-driver>` *recommended*
 - :doc:`DCC++ Throttle (Android) <dccpp-throttle>`
 - :doc:`DCCpp CAB (android) <dccpp-cab>`
-- :doc:`Cab Engineer: DCC Throttle (Andriod) <cab-engineer>`
+- :doc:`Cab Engineer: DCC Throttle (Android) <cab-engineer>`
 - :doc:`DigiTrainsPro (Android, iOS, Windows) <digitrainspro>` *- Requires JMRI*
+- :doc:`LocoLink (Android, iOS, Windows, Mac, Linux) <locolink>`
 - :doc:`RtDtive DCC++ (Android) <rtdrive-dccpp>`
 - :doc:`DCC-EX CAB (iOS and Android) <dccex-cab>`
 - :doc:`WiThrottle Cab (iOS and Android) <withrottle-cab>`
+- `Vector Throttle <https://railworksstudio.com/vector/>`_
 
 Apple iOS (Phones and Tablets)
 ------------------------------
 
 - :doc:`DigiTrainsPro (Android, iOS, Windows) <digitrainspro>` *- Requires JMRI*
-- :doc:`ThrottleCard (iOS) <throttlecard>`
-- :doc:`LocoLink (iOS and iPadOS) <locolink>`
+- :doc:`ThrottleCard (iOS) <throttlecard>` *recommended*
+- :doc:`LocoLink (Android, iOS, Windows, Mac, Linux) <locolink>`
 - :doc:`Locontrol (iOS) <locontrol>` *- Requires JMRI*
 - :doc:`SRCP Client (iOS) <srcpclient>`
 - :doc:`Train Driver (iOS) <train-driver>`
@@ -48,7 +50,7 @@ Personal Computers
 - :doc:`EX-WebThrottle (Web Browser) </ex-webthrottle/index>`  *recommended*
 - :doc:`JMRI (Windows, iOS, Linux) <jmri>`  *recommended*
 - :doc:`DigiTrainsPro (Android, iOS, Windows) <digitrainspro>` *- Requires JMRI*
-- :doc:`LocoLink (Windows and Mac) <locolink>`
+- :doc:`LocoLink (Android, iOS, Windows, Mac, Linux) <locolink>`
 - :doc:`Railroad Automation <railroad-automation>` *- Requires IoTT Red Hat*
 - :doc:`ThrottleCard (M1 Mac) <throttlecard>` *- Requires WiThrottle server*
 - :doc:`Train Throttle (Mac, Windows) <train-throttle>` *- Requires WiThrottle server*
@@ -70,7 +72,7 @@ Note: The Android throttle apps listed above can be made to made to run on Windo
     DCC++ Throttle (android) <dccpp-throttle>
     DigiTrainsPro (Android, iOS, Windows) <digitrainspro>
     Locontrol (iOS) <locontrol>
-    LocoLink (Windows, Mac, iOS and iPadOS) <locolink>
+    LocoLink (Android, iOS, Windows, Mac, Linux) <locolink>
     Railroad Automation (Windows) <railroad-automation>
     RtDrive DCC++ (Android) <rtdrive-dccpp>
     SRCP Client (iOS) <srcpclient>
@@ -81,3 +83,4 @@ Note: The Android throttle apps listed above can be made to made to run on Windo
     Signal Cab (iOS) <signal-cab>
     DCC Commander (iOS) <dcc-commander>
     Android Apps on Windows <android-apps-on-windows>
+ 

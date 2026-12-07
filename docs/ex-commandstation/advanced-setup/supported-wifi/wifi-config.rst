@@ -186,7 +186,7 @@ If you wish to use your home network internet (for example, if your data plan is
 
 Once you are connected to the Command Station with your cell phone, you can run your WiFi Throttle app, enter the IP Address for the Server Address (**the default is usually 192.168.4.1, but it will be displayed in your serial monitor log if you are unsure**), enter **2560 for the port number**, and then select and acquire your loco by its address. If you don't know your loco address, see the ``<R>`` command in the :ref:`native-command-r` section of the Command Reference.
 
-.. note:: Your Mobile Throttle function keys are user defined default function keys, not the function keys you used in either |JMRI| or Rocrail engine roster function keys.
+.. note:: Your Mobile Throttle function keys are user defined default function keys, not the function keys you used in |JMRI| as engine roster function keys.
 
 **Once again:**
 

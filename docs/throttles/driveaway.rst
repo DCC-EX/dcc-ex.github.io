@@ -39,7 +39,7 @@ An Arduino Mega |EX-CS| + WiFi enabled Command Station in Standalone Operations 
 
 Setup an Arduino Mega |EX-CS| + ESP 8266 WiFi MakerFab Shield or a ESP01 WiFi board in either Access Point AP mode or Station STA (client) mode through a shared Router for a Command Station (CS) Standalone Operations configuration. Then the |Engine Driver| and Command Station both sign on to the common SSID Name and Password to share the common WiFi signal and channel. 
 
-This Standalone WiFi configuration works Without the use of any additional PC, Mac or PI hardware or third party software controller's like |JMRI| or Rocrail interfaces.
+This Standalone WiFi configuration works without the use of any additional PC, Mac or PI hardware or third party software controller's like |JMRI| or iTrain interfaces.
 
 How it works
 =============

@@ -22,6 +22,7 @@ Android (Phones and Tablets)
 - :doc:`DCCpp CAB (Android) <dccpp-cab>`
 - :doc:`Cab Engineer: DCC Throttle (Android) <cab-engineer>`
 - :doc:`DigiTrainsPro (Android, iOS, Windows) <digitrainspro>` *- Requires JMRI*
+- :doc:`LocoLink (Android, iOS, Windows, Mac, Linux) <locolink>`
 - :doc:`RtDtive DCC++ (Android) <rtdrive-dccpp>`
 - :doc:`DCC-EX CAB (iOS and Android) <dccex-cab>`
 - :doc:`WiThrottle Cab (iOS and Android) <withrottle-cab>`
@@ -32,6 +33,7 @@ Apple iOS (Phones and Tablets)
 
 - :doc:`DigiTrainsPro (Android, iOS, Windows) <digitrainspro>` *- Requires JMRI*
 - :doc:`ThrottleCard (iOS) <throttlecard>` *recommended*
+- :doc:`LocoLink (Android, iOS, Windows, Mac, Linux) <locolink>`
 - :doc:`Locontrol (iOS) <locontrol>` *- Requires JMRI*
 - :doc:`SRCP Client (iOS) <srcpclient>`
 - :doc:`Train Driver (iOS) <train-driver>`
@@ -48,6 +50,7 @@ Personal Computers
 - :doc:`EX-WebThrottle (Web Browser) </ex-webthrottle/index>`  *recommended*
 - :doc:`JMRI (Windows, iOS, Linux) <jmri>`  *recommended*
 - :doc:`DigiTrainsPro (Android, iOS, Windows) <digitrainspro>` *- Requires JMRI*
+- :doc:`LocoLink (Android, iOS, Windows, Mac, Linux) <locolink>`
 - :doc:`Railroad Automation <railroad-automation>` *- Requires IoTT Red Hat*
 - :doc:`ThrottleCard (M1 Mac) <throttlecard>` *- Requires WiThrottle server*
 - :doc:`Train Throttle (Mac, Windows) <train-throttle>` *- Requires WiThrottle server*
@@ -69,6 +72,7 @@ Note: The Android throttle apps listed above can be made to made to run on Windo
     DCC++ Throttle (android) <dccpp-throttle>
     DigiTrainsPro (Android, iOS, Windows) <digitrainspro>
     Locontrol (iOS) <locontrol>
+    LocoLink (Android, iOS, Windows, Mac, Linux) <locolink>
     Railroad Automation (Windows) <railroad-automation>
     RtDrive DCC++ (Android) <rtdrive-dccpp>
     SRCP Client (iOS) <srcpclient>

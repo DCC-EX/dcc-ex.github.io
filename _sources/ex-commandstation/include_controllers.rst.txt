@@ -46,7 +46,7 @@ The Throttle (Controller)
 
 Since the |EX-CS| simply accepts commands to turn into signals for your layout, you need something that sends those commands to run your trains - a controller. (It isn't very practical to type something like <t 1 3 75 1> into a serial monitor to tell your train to move each time! 😉)
 
-A controller can be a hardware device like a handheld throttle (also called a Controller or Cab), an App that runs on your phone, a Web Page, or front-end software like |JMRI| or Rocrail that runs on a computer or Raspberry Pi. 
+A controller can be a hardware device like a handheld throttle (also called a Controller or Cab), an App that runs on your phone, a Web Page, or front-end software like |JMRI| that runs on a computer or Raspberry Pi. 
 
 ----
 

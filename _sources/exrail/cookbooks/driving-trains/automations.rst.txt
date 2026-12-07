@@ -15,4 +15,4 @@ By creating an AUTOMATION in |EX-R|, your throttle/controller app will show the 
 
 The AUTOMATION will take over driving the loco but you will still see the throttle moving if the loco changes speed. If you manually alter the speed with the throttle that will take effect normally as the automation spends most of its time in an AT command waiting for the train to reach a sensor, and will not wake up again until the sensor is detected. You may, for example, stop the train manually to fix a derailment, dropped rolling stock or cat sitting on the track. When you restart the loco and drive it to the sensor the automation is expecting, the automation will carry on.
 
-Of particular interest, compared with a PC (JMRI, iTrain, RocRail etc) running the loco, |EX-R| is only interested in the sensor your task is trying to reach. This makes it vastly more efficient than even the fastest PC system.
+Of particular interest, compared with a PC (JMRI, iTrain etc) running the loco, |EX-R| is only interested in the sensor your task is trying to reach. This makes it vastly more efficient than even the fastest PC system.

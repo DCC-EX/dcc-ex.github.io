@@ -21,7 +21,7 @@ DCC-EX Model Railroading
     
     Our easy to use, **ready-to-run** and **do-it-yourself** products use *either* our own custom hardware *or* off-the-shelf Arduino and similar technology. 
     
-    Our **free and open source** :doc:`EX-CommandStation software </ex-commandstation/index>` is supported by numerous third party hardware and apps like |JMRI|, |Engine Driver|, |WiThrottle|, Rocrail and more. 
+    Our **free and open source** :doc:`EX-CommandStation software </ex-commandstation/index>` is supported by numerous third party hardware and apps like |JMRI|, |Engine Driver|, |WiThrottle| and more. 
     
     **Our mission** is to provide free and open source software and hardware designs to make model railroading accessible and affordable to everyone. Read more about our entire "EX"-osystem of offerings in the following pages.
 

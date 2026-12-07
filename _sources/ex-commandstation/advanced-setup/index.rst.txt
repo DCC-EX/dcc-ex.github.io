@@ -159,6 +159,8 @@ The simplest option, requiring only a simple download, is to use |EX-I|. There a
 
 The |Arduino IDE| requires some software to be installed on your computer, however due to the flexibility this provides can be a better alternative than |EX-I|.
 
+.. note:: The |Arduino IDE| cannot be used to install the **EX-CommandStation** software from version 5.9, which is currently in DEVEL. You will need to use |VSC| for version 5.9 or later.
+
 .. toctree::
   :maxdepth: 2
   

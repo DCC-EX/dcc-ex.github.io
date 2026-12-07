@@ -49,6 +49,11 @@ If you have purchased a |EX-CSB1| it will have come with the |EX-CS| software al
 
    The |EX-I| described below will meet 100% of the needs of a |conductor-text| or |tinkerer-text| with considerably less effort. 
 
+.. note:: 
+
+    **EX-Installer** cannot be used to install the **EX-CommandStation** software from version 5.9.  
+    *The current production version, 5.6.x, is still fully supported.*
+
 |force-break|
 
 ----

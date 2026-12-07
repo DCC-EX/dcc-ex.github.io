@@ -30,6 +30,11 @@ Using the Installer (Windows x32, MacOS or Linux)
 
   We hope to have a new version available soon.
 
+.. note:: 
+
+    **EX-Installer** cannot be used to install the **EX-CommandStation** software from version 5.9.  
+    *The current production version, 5.6.x, is still fully supported.*
+
 .. sidebar::
    :class: sidebar-on-this-page
 

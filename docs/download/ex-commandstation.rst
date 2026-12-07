@@ -84,6 +84,9 @@ If you plan to use the the |Arduino IDE| or |VSC| to configure your |EX-CS| you 
 
    The |EX-I| will meet 100% of the needs of a |conductor-text| or |tinkerer-text| with considerably less effort. 
 
+.. note:: The |Arduino IDE| cannot be used to install the **EX-CommandStation** software from version 5.9, which is currently in DEVEL. You will need to use |VSC| for version 5.9 or later.
+
+
 Latest EX-CommandStation Official Release
 -----------------------------------------
 
@@ -104,6 +107,8 @@ Latest EX-CommandStation Unreleased Development Version
    .. rst-class:: dcclink
 
    `Development Version <https://github.com/DCC-EX/CommandStation-EX/tree/devel>`_ |EXTERNAL-LINK|
+
+.. note:: The |Arduino IDE| cannot be used to install the **EX-CommandStation** software from version 5.9, which is currently in DEVEL. You will need to use |VSC| for version 5.9 or later.
 
 |force-break|
 
